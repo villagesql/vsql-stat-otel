@@ -1,0 +1,34 @@
+{
+  "name": "vsql_stat_otel",
+  "label": "vsql_stat_otel",
+  "version": "0.0.1",
+  "description": "Per-query telemetry shipped as OpenTelemetry logs over OTLP/HTTP (port 4318)",
+  "maturity": "dev",
+  "license": "GPL-2.0",
+  "author": "VillageSQL Contributors",
+  "build_model": "cmake",
+  "abi_status": "dev",
+  "build_packages": {
+    "apt": [
+      "libcurl4-openssl-dev"
+    ],
+    "brew": [
+      "curl"
+    ]
+  },
+  "runtime_packages": {
+    "apt": [
+      "libcurl4t64"
+    ],
+    "brew": [
+      "curl"
+    ]
+  },
+  "external_sources": [
+    {
+      "name": "vsql-stat-core",
+      "kind": "submodule",
+      "path": "core"
+    }
+  ]
+}
